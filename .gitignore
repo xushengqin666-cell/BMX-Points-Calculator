@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv_bmx/
+venv/
+
+# PyCharm / IDE
+.idea/
+.vscode/
+*.iml
+
+# Test output files (regenerated on every run)
+*.txt
+*.csv
+*_panda.html
+
+# macOS
+.DS_Store
